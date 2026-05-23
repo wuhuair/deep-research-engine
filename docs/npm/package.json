@@ -1,0 +1,28 @@
+{
+  "name": "deep-research-engine",
+  "version": "1.0.27",
+  "description": "WebSocket client for Deep Research Engine",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "deep-research-engine",
+    "websocket",
+    "ai",
+    "research"
+  ],
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wuhuair/deep-research-engine.git"
+  },
+  "author": "Deep Research Engine Team",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/wuhuair/deep-research-engine/issues"
+  },
+  "homepage": "https://github.com/wuhuair/deep-research-engine#readme"
+}
